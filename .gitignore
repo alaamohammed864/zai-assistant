@@ -1,0 +1,14 @@
+# Node modules
+node_modules/
+
+# Build output
+/build
+
+# IDE settings
+.vscode/
+
+# Environment variables
+.env
+
+# Logs
+logs/
